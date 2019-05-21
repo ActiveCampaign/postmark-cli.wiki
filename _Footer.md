@@ -1,1 +1,1 @@
-[Postmark CLI](https://github.com/wildbit/postmark-cli) - CLI tool for managing Postmark templates, send email and more
+[Postmark CLI](https://github.com/wildbit/postmark-cli) - access Postmark API easily with command line interface
