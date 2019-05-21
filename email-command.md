@@ -1,4 +1,4 @@
-Send an email via Postmark.
+Send an email via Postmark. Authentication is done by [server token](https://github.com/wildbit/postmark-cli/wiki/Authentication).
 
 ### raw [options]
 
