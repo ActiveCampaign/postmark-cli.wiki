@@ -1,1 +1,3 @@
 Postmark CLI is a simple command line interface tool for managing templates, send emails, fetch servers on your Postmark account. 
+
+Head to [getting started](https://github.com/wildbit/postmark-cli/wiki/Getting-started) page to see what is required to get started with Postmark CLI, or go straight to one of the [command pages](https://github.com/wildbit/postmark-cli/wiki/email-command) in case you are already familiar with the tool
