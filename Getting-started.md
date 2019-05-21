@@ -1,3 +1,5 @@
+Before you start using Postmark CLI, you would need a [Postmark](https://postmarkapp.com/).
+
 Getting started with [Postmark](https://postmarkapp.com/) in general is very easy. In order to start using full potential of Postmark CLI, you will need to:
 
 * [Signup for a new account](https://account.postmarkapp.com/sign_up)
