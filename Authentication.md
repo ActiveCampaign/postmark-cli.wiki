@@ -8,4 +8,4 @@ $ POSTMARK_ACCOUNT_TOKEN=123 servers list [options]
 
 If a token is not supplied as an environment variable, you will be prompted for the server or account token after running the command.
 
-<img src="./media/token-prompt.png" width="100%" style="max-width: 930px;">
+<img src="https://github.com/wildbit/postmark-cli/media/token-prompt.png" width="100%" style="max-width: 930px;">
