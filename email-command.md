@@ -11,6 +11,7 @@ $ postmark email raw --from="" --to="" --subject="howdy" --html="<h1>Hi there</h
 --from, -f     Email address you are sending from. Must be an address on a
                 verified domain or confirmed Sender Signature.
                                                            [string] [required]
+
 --to, -t       Email address you are sending to            [string] [required]
 --subject      The subject line of the email               [string] [required]
 --html         The HTML version of the email                          [string]
