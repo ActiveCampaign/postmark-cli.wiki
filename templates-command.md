@@ -1,4 +1,5 @@
-Provides a push and pull workflow for your email templates. This lets you store your templates in version control and push to Postmark via a CI/CD pipeline.
+Provides a push and pull workflow for your email templates. 
+This lets you store your templates in version control and push to Postmark via a CI/CD pipeline.
 
 **⚠️ Before you get started**, make sure that all of your templates have an alias. Check out our [help doc](https://postmarkapp.com/support/article/1117-how-do-i-use-a-template-alias) for more info.
 
