@@ -44,7 +44,7 @@ $ postmark templates push ~/Desktop/my_templates
 
 By default, you will be asked to confirm your changes before pushing your templates.
 
-<img src="./media/push-confirm.png" width="100%" style="max-width: 930px;">
+<img src="https://raw.githubusercontent.com/wildbit/postmark-cli/master/media/push-confirm.png" width="100%" style="max-width: 930px;">
 
 You can force push templates which disables the confirmation by including the `-f` flag.
 
