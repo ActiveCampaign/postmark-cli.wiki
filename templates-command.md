@@ -2,6 +2,8 @@ Provides a push and pull workflow for your email templates. This lets you store 
 
 **⚠️ Before you get started**, make sure that all of your templates have an alias. Check out our [help doc](https://postmarkapp.com/support/article/1117-how-do-i-use-a-template-alias) for more info.
 
+Authentication is done by [server token](https://github.com/wildbit/postmark-cli/wiki/Authentication).
+
 ### pull _&lt;output directory&gt;_ [options]
 
 Download templates from a Postmark server to your local file system.
