@@ -1,6 +1,6 @@
-### list [options]
+Fetch a list of servers on an account. Authentication is done by [account token](https://github.com/wildbit/postmark-cli/wiki/Authentication).
 
-Fetch a list of servers on an account.
+### list [options]
 
 ```bash
 $ postmark servers list
