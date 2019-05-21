@@ -1,0 +1,1 @@
+[Postmark CLI](https://github.com/wildbit/postmark-cli) - CLI tool for managing Postmark templates and more
