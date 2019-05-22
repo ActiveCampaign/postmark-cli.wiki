@@ -1,9 +1,11 @@
 Fetch a list of servers on an account. Authentication is done by [account token](https://github.com/wildbit/postmark-cli/wiki/Authentication).
 
+<img src="https://raw.githubusercontent.com/wildbit/postmark-cli/master/media/servers-list.png" width="100%" style="max-width: 930px;">
+
 ### list [options]
 
 ```bash
-$ postmark servers list
+$ postmark servers list [options]
 
 # Options
 --count, -c        Number of servers to return                        [number]
