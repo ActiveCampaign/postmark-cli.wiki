@@ -11,7 +11,7 @@ Authentication is done by [server token](https://github.com/wildbit/postmark-cli
 Download templates from a Postmark server to your local file system.
 
 ```bash
-$ postmark templates pull ~/Desktop/my-emails
+$ postmark templates pull ~/Desktop/pm-templates
 
 # Options
 --overwrite, -o  Overwrite templates if they already exist [boolean]
@@ -20,7 +20,7 @@ $ postmark templates pull ~/Desktop/my-emails
 Here’s an example of the directory structure that is downloaded:
 
 ```bash
-my-emails
+pm-templates
 ├── _layouts
 │   └── plain
 │       ├── content.html
@@ -67,7 +67,7 @@ Layouts are located under the `_layout` folder and standard templates will be lo
 Pushes templates from the local file system to a Postmark server.
 
 ```bash
-$ postmark templates push ~/Desktop/my-emails
+$ postmark templates push ~/Desktop/pm-templates
 
 # Options
 --force, -f  Disable confirmation before pushing templates           [boolean]
@@ -80,5 +80,5 @@ By default, you will be asked to confirm your changes before pushing your templa
 You can force push templates which disables the confirmation by including the `-f` flag.
 
 ```bash
-$ postmark templates push ~/Desktop/my_templates -f
+$ postmark templates push ~/Desktop/pm-templates -f
 ```
