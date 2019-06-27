@@ -11,18 +11,22 @@ Authentication is done by [server token](https://github.com/wildbit/postmark-cli
 Download templates from a Postmark server to your local file system.
 
 ```bash
-$ postmark templates pull ~/Desktop/my_templates
+$ postmark templates pull ~/Desktop/my-emails
 
 # Options
---overwrite, -o  Overwrite templates if they already exist
-                                                    [boolean] [default: false]
+--overwrite, -o  Overwrite templates if they already exist [boolean]
 ```
 
 Here’s an example of the directory structure that is downloaded:
 
 ```bash
-my_templates
-├── password_reset
+my-emails
+├── _layouts
+│   └── plain
+│       ├── content.html
+│       ├── content.txt
+│       └── meta.json
+└── password-reset
 │   ├── content.html
 │   ├── content.txt
 │   └── meta.json
@@ -31,7 +35,30 @@ my_templates
     └── meta.json
 ```
 
-Each template is stored in its own subdirectory with the HTML and text content, and metadata. The metadata contains the template’s name, subject, and alias.
+Layouts are located under the `_layout` folder and standard templates will be located in the root directory. Each template or layout gets its own folder that contains the HTML and text content, along with metadata in a JSON file.
+
+#### Metadata
+`meta.json` is required for pushing your templates to Postmark. This lets you keep track of and update values such as aliases, subjects, names, etc for your templates. Here is the JSON structure for standard templates versus layouts:
+
+**Standard Templates**
+```json
+{
+  "Name": "Receipt",
+  "Alias": "receipt",
+  "Subject": "Receipt for {{ product_name }}",
+  "TemplateType": "Standard",
+  "LayoutTemplate": "plain"
+}
+```
+
+**Layouts**
+```json
+{
+  "Name": "Plain",
+  "Alias": "plain",
+  "TemplateType": "Layout"
+}
+```
 
 **⚠️ Note:** If you update the template alias in `meta.json`, be sure to rename the template’s directory so it matches. This prevents conflicts down the line when pulling templates.
 
@@ -40,7 +67,7 @@ Each template is stored in its own subdirectory with the HTML and text content, 
 Pushes templates from the local file system to a Postmark server.
 
 ```bash
-$ postmark templates push ~/Desktop/my_templates
+$ postmark templates push ~/Desktop/my-emails
 
 # Options
 --force, -f  Disable confirmation before pushing templates           [boolean]
