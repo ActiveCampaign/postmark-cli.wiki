@@ -1,6 +1,6 @@
 Each command requires an [account or server token](https://postmarkapp.com/support/article/1008-what-are-the-account-and-server-api-tokens) depending on the level of access required.
 
-To execute commands without needing to manually enter your token, you may specify environment variables in your `.bashrc` or as part of you CI config:
+To execute commands without needing to manually enter your token, you may specify environment variables in your `.bashrc` or as part of your CI config:
 
 ```
 export POSTMARK_ACCOUNT_TOKEN='<account token>'
