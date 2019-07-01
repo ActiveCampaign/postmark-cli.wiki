@@ -9,7 +9,7 @@ export POSTMARK_SERVER_TOKEN='<server token>'
 
 The benefit of the above is that these values will not be echoed in your console logs, and you will be able to run cli commands "non-interactively" (as is necessary for most CI/CD setups).
 
-If the necessary token is not supplied as an environment variable, you will be prompted for your the token when running a postmark cli command:
+If the necessary token is not supplied as an environment variable, you will be prompted for the token when running a postmark cli command:
 
 <img src="https://raw.githubusercontent.com/wildbit/postmark-cli/master/media/token-prompt.png" width="100%" style="max-width: 930px;">
 
