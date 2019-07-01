@@ -13,5 +13,6 @@ If the necessary token is not supplied as an environment variable, you will be p
 
 <img src="https://raw.githubusercontent.com/wildbit/postmark-cli/master/media/token-prompt.png" width="100%" style="max-width: 930px;">
 
+
 We highly recommend using environment variables with postmark cli to protect your token from "leaking" into logs or accidentally being displayed directly on/appearing in your shell's history.
 
