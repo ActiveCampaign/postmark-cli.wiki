@@ -85,7 +85,7 @@ $ postmark templates push ~/Desktop/pm-templates -f
 
 ### preview _&lt;templates directory&gt;_ [options]
 
-Spin up a local development server at [`https://localhost:3005`](https://localhost:3005) so that you can preview your templates and layouts. Be sure to pull your templates before running the `preview` command. See the [release notes](https://github.com/wildbit/postmark-cli/releases/tag/1.3.2) for more details.
+Spin up a local development server at [`http://localhost:3005`](http://localhost:3005) so that you can preview your templates and layouts. Be sure to pull your templates before running the `preview` command. See the [release notes](https://github.com/wildbit/postmark-cli/releases/tag/1.3.2) for more details.
 
 ```bash
 $ postmark templates preview ~/Desktop/pm-templates
