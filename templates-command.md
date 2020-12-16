@@ -64,13 +64,15 @@ Layouts are located under the `_layout` folder and standard templates will be lo
 
 ### push _&lt;templates directory&gt;_ [options]
 
-Pushes templates from the local file system to a Postmark server.
+Pushes changed templates from the local file system to a Postmark server.
 
 ```bash
 $ postmark templates push ~/Desktop/pm-templates
 
 # Options
 --force, -f  Disable confirmation before pushing templates           [boolean]
+--all, -a    Push all local templates up to Postmark regardless of 
+             whether they changed                                    [boolean]
 ```
 
 By default, you will be asked to confirm your changes before pushing your templates.
